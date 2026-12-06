@@ -1,0 +1,8 @@
+{
+  "name": "agency-crew",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "A 15-specialist AI marketing agency for Claude Code: research, strategy, copy, landing pages, creative, video, paid traffic, SEO, analytics and client success, coordinated by the Architect.",
+  "author": { "name": "agency-crew" },
+  "keywords": ["marketing", "agency", "agents", "copywriting", "ads", "funnels"]
+}

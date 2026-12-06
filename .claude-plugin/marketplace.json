@@ -1,0 +1,11 @@
+{
+  "name": "agency-crew-marketplace",
+  "owner": { "name": "agency-crew" },
+  "plugins": [
+    {
+      "name": "agency-crew",
+      "source": "./",
+      "description": "15 marketing specialist subagents plus an Architect orchestrator."
+    }
+  ]
+}
